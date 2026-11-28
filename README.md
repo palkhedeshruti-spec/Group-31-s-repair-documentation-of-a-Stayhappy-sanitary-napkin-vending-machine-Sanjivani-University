@@ -1,2 +1,0 @@
-# Group-31-s-repair-documentation-of-a-Stayhappy-sanitary-napkin-vending-machine-Sanjivani-University
-Group 31's Stayhappy sanitary napkin vending machine repair at Sanjivani University's Tinker's Lab. Fixed a coin acceptor that rejected every coin and a spiral spring that wouldn't rotate. Includes a five-module hardware breakdown, wiring diagram, SolidWorks 3D model, and a laser cutting guide with an MDF name tag practice piece.
